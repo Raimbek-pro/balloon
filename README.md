@@ -23,6 +23,17 @@ Most AI chat apps bury your best insights in an endless scroll of disposable thr
 
 ---
 
+## Screenshots
+
+<p align="center">
+  <img src="docs/screenshots/quick-google.jpg" alt="Quick-Google Mini-Window" width="23%" />
+  <img src="docs/screenshots/clip-edit.jpg" alt="Clip & Edit Studio" width="23%" />
+  <img src="docs/screenshots/folder-clips.jpg" alt="Liquid Glass Folder Cards & OCR" width="23%" />
+  <img src="docs/screenshots/folder-details.jpg" alt="Dynamic Ambient Folder Details" width="23%" />
+</p>
+
+---
+
 ## Key Features
 
 ### Chat & Reasoning (`Gemini Helium`)
