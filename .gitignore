@@ -1,0 +1,21 @@
+*.iml
+.gradle/
+.kotlin/
+/local.properties
+/.idea/
+.DS_Store
+/build/
+/app/build/
+/captures/
+.externalNativeBuild
+.cxx
+
+# Release binaries & signing secrets (distribute APKs via GitHub Releases)
+*.apk
+*.aab
+*.keystore
+*.jks
+keystore.properties
+
+# Third-party user-imported sticker packs (excluded from public repo for copyright safety)
+app/src/main/assets/stickers/
